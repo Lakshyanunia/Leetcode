@@ -33,11 +33,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Lakshyanunia/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Lakshyanunia/Leetcode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Lakshyanunia/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Array
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Lakshyanunia/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1528-shuffle-string](https://github.com/Lakshyanunia/Leetcode/tree/master/1528-shuffle-string) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Lakshyanunia/Leetcode/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Lakshyanunia/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -81,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/Lakshyanunia/Leetcode/tree/master/1859-sorting-the-sentence) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Lakshyanunia/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
